@@ -1,0 +1,37 @@
+WELCOM IB - projet Android (WebView)
+=====================================
+
+Ce dossier contient l'application WELCOM IB prête à être compilée en APK.
+Elle affiche le quiz (fichier app/src/main/assets/index.html) dans une WebView :
+elle marche sans internet, garde les scores, et le bouton "Imprimer les questions"
+ouvre l'impression Android (enregistrer en PDF possible).
+
+SANS INSTALLER ANDROID STUDIO : GitHub construit l'APK pour toi
+1. Crée un compte gratuit sur github.com, puis un nouveau dépôt (New repository), nom : welcom-ib.
+2. Décompresse ce zip. Dans le dépôt : Add file > Upload files, puis glisse TOUT le contenu
+   du dossier WELCOM-IB-Android (y compris le dossier caché .github) et clique Commit changes.
+   Si le dossier .github n'est pas pris : Add file > Create new file, écris le nom
+   .github/workflows/build.yml et colle le contenu du fichier build.yml fourni.
+3. Onglet "Actions" : attends environ 3 à 5 minutes que "Construire l'APK" devienne vert.
+   (Si rien ne démarre : clique sur "Construire l'APK" puis "Run workflow".)
+4. Ouvre l'exécution terminée, en bas "Artifacts" : télécharge WELCOM-IB-apk (c'est un .zip
+   qui contient app-debug.apk). Copie l'APK sur le téléphone et installe-le.
+
+AVEC ANDROID STUDIO (sur ton PC Windows)
+1. Installe Android Studio (developer.android.com/studio).
+2. Décompresse ce dossier, puis File > Open et choisis le dossier "WELCOM-IB-Android".
+3. Attends la fin de "Gradle Sync" (internet nécessaire la première fois).
+   Si Android Studio propose de mettre à jour Gradle ou le plugin Android, accepte.
+4. Menu Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Clique sur "locate" dans la bulle : le fichier est app/build/outputs/apk/debug/app-debug.apk.
+6. Copie l'APK sur le téléphone (câble USB, WhatsApp, e-mail) et ouvre-le.
+   Autorise l'installation depuis cette source si Android le demande.
+
+POUR MODIFIER LES QUESTIONS
+Le quiz est le fichier app/src/main/assets/index.html : remplace-le par une
+nouvelle version hors ligne, puis refais l'étape 4.
+
+NOTE
+Ce projet n'a pas pu être compilé là où je l'ai préparé : la première
+compilation chez toi peut demander un petit ajustement de version (Android Studio l'indique).
+L'APK "debug" est parfait pour ton usage personnel ; il n'est pas destiné au Play Store.
